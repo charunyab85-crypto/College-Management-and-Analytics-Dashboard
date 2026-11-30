@@ -4,6 +4,7 @@ import matplotlib.pyplot as plt
 from PIL import Image
 from io import BytesIO
 from datetime import date
+from fee_payment import fee_payment_page
 
 # ---------------------------------------------------------
 # PAGE CONFIGURATION
@@ -459,7 +460,8 @@ else:
             "Sales Analysis",
             "Student Profile",
             "Student Feedback",
-            "Image Upload"
+            "Image Upload",
+            "Fee Payment"
         ]
     )
 
@@ -510,3 +512,5 @@ else:
 
     elif menu == "Image Upload":
         image_upload_page()
+    elif menu == "Fee Payment":
+        fee_payment_page()
